@@ -1,0 +1,29 @@
+HEADINGS
+
+This is a paragraph.
+
+Use *asterisks* for emphasis.
+
+Links can be raw: https://example.com/
+
+> Maybe this could still be a blockquote.
+
+Code probably doesn't need backticks, which means you could reference HTML elements like <div> just using angle brackets.
+
+- List item
+- List item
+- List item
+
+1. List item
+2. List item
+3. List item
+
+You can also use Emoji! 😄
+
+You can also use Emoticons! :)
+
+You can also use Kaomoji! (^_^) <(^_^<) <('.'-^) <( -'.'- )>
+
+REFERENCES
+- https://en.wikipedia.org/wiki/Emoticon
+- https://en.wikipedia.org/wiki/Kaomoji
