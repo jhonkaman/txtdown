@@ -7,6 +7,12 @@ Use *asterisks* for emphasis.
 Links can be raw: https://example.com/
 
 > Maybe this could still be a blockquote.
+> or you could
+> use it
+> for greentext stories
+
+"Maybe this could still be a blockquote."
+- John Smith
 
 Code probably doesn't need backticks, which means you could reference HTML elements like <div> just using angle brackets.
 
